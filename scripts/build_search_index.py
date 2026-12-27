@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bangun data/search-index.json.gz untuk Pencarian Lintas Semua Rak di musearchive/perpustakaan.
+"""Bangun data/search-index.json.gz untuk Pencarian Lintas Semua Rak di grokarsip/perpustakaan.
 
 Membaca isi semua rak dari pages/<id>.js (lewat scripts/extract_shelf_items.mjs):
   - Novel GL 52shuku (Rak 1-48 + Rak Novel GL Mirip)

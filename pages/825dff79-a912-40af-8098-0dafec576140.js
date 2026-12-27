@@ -210,7 +210,7 @@ const LIBRARIES = [
     group: "gl",
     site: "10.600 judul dalam 117 rak + 5 penjelajah + Favorit Baihe Link (1.978 novel GL favorit dalam 5 rak) · sinopsis panjang bahasa Indonesia & tautan baca 52shuku/NovelUpdates",
     date: "Beranda koleksi",
-    href: `https://musearchive.github.io/baihe-arsip/`,
+    href: `https://grokarsip.github.io/baihe-arsip/`,
     mark: "BH",
     keywords: "daftar pustaka koleksi baihe baihe arsip favorit baihe link novel gl yuri tiongkok 52shuku novelupdates trope acak harian paling tebal paling banyak disukai pencari mirip indonesia"
   },
@@ -219,7 +219,7 @@ const LIBRARIES = [
     group: "gl",
     site: "Gacha bacaan dari 10.147 novel Baihe · pilih mood (Manis & Santai, Tegang / Kiamat, Balas Dendam / Bikin Puas, Dunia Hiburan, Kerajaan / Kuno, ABO / Fantasi, Lintas Dunia Cepat), panjang halaman, dan Favorit Baihe Link, lalu acak 3 rekomendasi · sinopsis panjang bahasa Indonesia",
     date: "Gacha bacaan",
-    href: `https://musearchive.github.io/baihe-arsip/pages/9b2f918e-1695-4569-837d-24fdf5759817.html`,
+    href: `https://grokarsip.github.io/baihe-arsip/pages/9b2f918e-1695-4569-837d-24fdf5759817.html`,
     mark: "MD",
     keywords: "pemilih bacaan sesuai mood gacha bacaan acak rekomendasi mood baihe novel gl manis santai tegang kiamat balas dendam dunia hiburan kerajaan kuno abo fantasi lintas dunia cepat indonesia"
   },
@@ -228,7 +228,7 @@ const LIBRARIES = [
     group: "gl",
     site: "Top 100 penulis Baihe dari 10.147 novel · urutkan menurut Favorit Baihe Link, paling produktif, atau total halaman · filter trope dan daftar karya lengkap dengan sinopsis bahasa Indonesia",
     date: "4.686 penulis",
-    href: `https://musearchive.github.io/baihe-arsip/pages/ed20c9b2-2c9e-4c64-9e97-e89e6bad1bfe.html`,
+    href: `https://grokarsip.github.io/baihe-arsip/pages/ed20c9b2-2c9e-4c64-9e97-e89e6bad1bfe.html`,
     mark: "PN",
     keywords: "peringkat profil penulis baihe terpopuler top 100 author favorit produktif halaman trope indonesia"
   },

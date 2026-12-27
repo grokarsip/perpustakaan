@@ -1,4 +1,4 @@
-/* Pencarian Lintas Semua Rak — musearchive/perpustakaan
+/* Pencarian Lintas Semua Rak — grokarsip/perpustakaan
  * Menyisipkan satu kotak pencarian ringkas (kaca pembesar + input + tombol × bulat)
  * di beranda Daftar Pustaka Utama, semua hub, dan semua sub-rak.
  * Mencari ke seluruh rak yang terindeks di data/search-index.json.gz.

@@ -2,8 +2,8 @@
    Tanpa penyimpanan apa pun; hanya menyalin tautan sumber kartu ke papan klip. */
 (function () {
   "use strict";
-  if (window.__musearchiveCopyLink) return;
-  window.__musearchiveCopyLink = true;
+  if (window.__grokarsipCopyLink) return;
+  window.__grokarsipCopyLink = true;
 
   var CARD_SEL = [
     "article.gy-card", "article.fb-card", "article.pk-card", ".ap-work",
